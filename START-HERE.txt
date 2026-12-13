@@ -1,0 +1,36 @@
+GALAB ON-THE-GO  /  CHS TEAM 7
+Proposal edition
+
+WINDOWS AND SQL SERVER
+1. Extract the ZIP on Windows and start SQL Server.
+2. Run RunGalab/DBapplication.exe. To edit the project, open DBapplication.sln
+   in Visual Studio with .NET 8 and Windows desktop development installed.
+3. This edition creates GalabTeam7Course on its first run and seeds the
+   sample menu. It leaves the existing GalabTeam7 database intact. Accounts,
+   stock levels and order history from the old database are not imported.
+4. Register the first administrator. Create Kitchen and Cashier users in
+   Staff accounts. Sign out to register a separate customer account.
+5. For a named instance, edit Server in DBapplication/App.config for builds
+   from Visual Studio or RunGalab/DBapplication.dll.config for the EXE.
+   Keep Initial Catalog as GalabTeam7Course. The Windows account must be
+   able to create the database, or a DBA can create the empty database first.
+
+MOBILE
+1. In Windows Galab, open Phones and start sharing on the private Wi-Fi.
+2. Install Galab-Orders-3.0.apk on Android. For iPhone, build the included
+   iOS project on a Mac with a compatible Xcode and Apple signing.
+3. Copy the entire pairing link into Galab Orders. Tap Connect and sign in
+   as a customer. The code returns JSON when opened in a browser.
+4. Keep both devices on the same trusted Wi-Fi and the Windows app running.
+   The demo uses local HTTP. Use fictional credentials.
+
+PROJECT FILES
+DBapplication/SQL/Schema.sql     The 15 proposal tables
+DBapplication/SQL/Seed.sql       Roles, sample menu, and stock
+DBapplication/Mobile/LocalApi.cs ASP.NET Core minimal API
+DBapplication/Controller.cs      Rules and parameterized SQL queries
+DBapplication/DBManager.cs       SQL Server connection and transactions
+MobileShared/                    Shared .NET MAUI screens and JSON client
+Android/ and iOS/                Mobile platform projects
+CheckOrder.sql                   Read-only SQL examples for the demo
+Reports/                         Original proposal, ER report and mapping

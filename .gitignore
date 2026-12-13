@@ -1,0 +1,97 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# IDEs
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.swp
+
+# NuGet
+*.nupkg
+*.snupkg
+[Pp]ackages/
+project.lock.json
+project.fragment.lock.json
+
+# Logs and test results
+*.log
+*.binlog
+[Tt]est[Rr]esults/
+coverage*/
+*.coverage
+*.trx
+
+# MAUI: Android
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# MAUI: iOS and Mac Catalyst
+*.ipa
+*.app
+*.dSYM/
+*.mobileprovision
+*.p12
+*.cer
+
+# MAUI: Windows
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
+*.pfx
+
+# SQL Server local database files and backups
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.bacpac
+
+# SQLite
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.db-journal
+
+# SQL Server Database Projects (keep .sql and .sqlproj files)
+*.dbmdl
+*.jfm
+*.dacpac
+Generated_Artifacts/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.pubxml.user
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
